@@ -465,6 +465,11 @@ section{ padding:110px 0; position:relative; border-bottom:1px solid var(--line)
   transition:border-color .3s ease, gap .3s ease;
 }
 .proj-link:hover{ border-color:var(--orange); gap:10px; }
+.proj-status{
+  display:inline-flex; align-items:center; gap:6px; margin-top:16px;
+  font-family:var(--f-mono); font-size:.74rem; font-weight:600; color:var(--lime);
+  opacity:.9;
+}
 
 
 /* ============================== EXTRAS (soft skills + languages) ============================== */
@@ -637,7 +642,7 @@ footer{
 
         <div class="stat-row reveal" style="--d:.24s">
           <div class="stat"><b>3+</b><span>YRS TRAINING &amp; WORK</span></div>
-          <div class="stat"><b>3</b><span>CORE PROJECTS BUILT</span></div>
+          <div class="stat"><b>9+</b><span>PROJECTS BUILT &amp; SHIPPED</span></div>
           <div class="stat"><b>4</b><span>LANGUAGES SPOKEN</span></div>
           <div class="stat"><b>5</b><span>DESIGN TOOLS</span></div>
         </div>
@@ -764,9 +769,53 @@ footer{
     <div class="proj-grid">
 
       <div class="proj-card reveal">
-        <div class="proj-win"><span></span><span></span><span></span>billing_system.py</div>
+        <div class="proj-win"><span></span><span></span><span></span>ms_interior_decor.html</div>
         <div class="proj-body">
           <div class="proj-index">01</div>
+          <div class="proj-name">MS Interior &amp; Decor's</div>
+          <p class="proj-desc">Full-stack interior design &amp; decor web platform featuring a luxury project showcase, live client activity tracker, admin dashboard, analytics, and serverless backend.</p>
+          <div class="proj-tags"><span>HTML/CSS</span><span>JavaScript</span><span>Python</span><span>Cloudflare</span></div>
+          <a class="proj-link" href="https://www.msinteriordecor.com/" target="_blank" rel="noopener">View live →</a>
+        </div>
+      </div>
+
+      <div class="proj-card reveal" style="--d:.08s">
+        <div class="proj-win"><span></span><span></span><span></span>bizmind_ai.tsx</div>
+        <div class="proj-body">
+          <div class="proj-index">02</div>
+          <div class="proj-name">BizMind AI — SMB SaaS</div>
+          <p class="proj-desc">Multilingual (English, Tamil &amp; Hindi) AI-powered commercial SaaS platform built for Indian SMBs — with Next.js web &amp; Expo mobile apps, Supabase + PostgreSQL RLS, and localized INR/GST workflows.</p>
+          <div class="proj-tags"><span>Next.js</span><span>TypeScript</span><span>Supabase</span><span>AI SaaS</span></div>
+          <a class="proj-link" href="https://github.com/mohamedshafeeqpay-sketch/bizmind-ai" target="_blank" rel="noopener">View on GitHub →</a>
+        </div>
+      </div>
+
+      <div class="proj-card reveal" style="--d:.16s">
+        <div class="proj-win"><span></span><span></span><span></span>ai_marketing_manager.py</div>
+        <div class="proj-body">
+          <div class="proj-index">03</div>
+          <div class="proj-name">Webtown AI Marketing</div>
+          <p class="proj-desc">Enterprise AI marketing management platform featuring automated campaign workflows, analytics dashboards, and full-stack frontend and backend orchestration built for Webtown.</p>
+          <div class="proj-tags"><span>React</span><span>Python</span><span>AI Automation</span><span>REST API</span></div>
+          <span class="proj-status">● Enterprise AI Platform</span>
+        </div>
+      </div>
+
+      <div class="proj-card reveal" style="--d:.08s">
+        <div class="proj-win"><span></span><span></span><span></span>keepsake_shop.jsx</div>
+        <div class="proj-body">
+          <div class="proj-index">04</div>
+          <div class="proj-name">Keepsake — Gift Shop</div>
+          <p class="proj-desc">Modern curated gift shop e-commerce storefront built with React and Vite, deployed on Cloudflare Workers with smooth product browsing, collections, and responsive cart workflows.</p>
+          <div class="proj-tags"><span>React</span><span>Vite</span><span>Cloudflare</span><span>E-Commerce</span></div>
+          <span class="proj-status">● React + Vite Storefront</span>
+        </div>
+      </div>
+
+      <div class="proj-card reveal" style="--d:.16s">
+        <div class="proj-win"><span></span><span></span><span></span>billing_system.py</div>
+        <div class="proj-body">
+          <div class="proj-index">05</div>
           <div class="proj-name">Cafe Billing System</div>
           <p class="proj-desc">Console-based billing application with classes, objects, constructors, validation, and formatted invoice output — calculates totals, discount, tax, and payable amount, built for future MySQL menu storage.</p>
           <div class="proj-tags"><span>Python</span><span>OOP</span><span>Conditionals</span></div>
@@ -774,10 +823,10 @@ footer{
         </div>
       </div>
 
-      <div class="proj-card reveal" style="--d:.08s">
+      <div class="proj-card reveal" style="--d:.24s">
         <div class="proj-win"><span></span><span></span><span></span>akali_jewellery.html</div>
         <div class="proj-body">
-          <div class="proj-index">02</div>
+          <div class="proj-index">06</div>
           <div class="proj-name">Akali Jewellery</div>
           <p class="proj-desc">Elegant jewellery brand website showcasing collections with a refined look, smooth interactions, and a luxury e-commerce feel.</p>
           <div class="proj-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
@@ -785,10 +834,10 @@ footer{
         </div>
       </div>
 
-      <div class="proj-card reveal" style="--d:.16s">
+      <div class="proj-card reveal" style="--d:.08s">
         <div class="proj-win"><span></span><span></span><span></span>webtown_profile.html</div>
         <div class="proj-body">
-          <div class="proj-index">03</div>
+          <div class="proj-index">07</div>
           <div class="proj-name">Webtown UK — 3D Agency</div>
           <p class="proj-desc">High-fidelity agency profile for a UK-based studio specialising in AI-powered 3D WebGL experiences, product configurators, and immersive web interfaces.</p>
           <div class="proj-tags"><span>HTML</span><span>CSS</span><span>WebGL</span><span>Three.js</span></div>
@@ -796,10 +845,10 @@ footer{
         </div>
       </div>
 
-      <div class="proj-card reveal" style="--d:.24s">
+      <div class="proj-card reveal" style="--d:.16s">
         <div class="proj-win"><span></span><span></span><span></span>sk_builders.html</div>
         <div class="proj-body">
-          <div class="proj-index">04</div>
+          <div class="proj-index">08</div>
           <div class="proj-name">FORMA — Architecture Studio</div>
           <p class="proj-desc">Architecture and interior design studio website with a bold visual identity, project showcase, services breakdown, and contact form — built for SK Builders Co.</p>
           <div class="proj-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
@@ -807,10 +856,10 @@ footer{
         </div>
       </div>
 
-      <div class="proj-card reveal" style="--d:.32s">
+      <div class="proj-card reveal" style="--d:.24s">
         <div class="proj-win"><span></span><span></span><span></span>aurelia_cloths.html</div>
         <div class="proj-body">
-          <div class="proj-index">05</div>
+          <div class="proj-index">09</div>
           <div class="proj-name">Aurelia — Luxury Clothing</div>
           <p class="proj-desc">Premium clothing brand storefront with a quiet luxury aesthetic — features curated collections, new arrivals, product listings with pricing, and a seasonal editorial layout.</p>
           <div class="proj-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
@@ -864,6 +913,7 @@ footer{
         <a href="mailto:mdshafeeq2418@gmail.com"><span class="k">email</span> mdshafeeq2418@gmail.com</a>
         <a href="tel:+916380500454"><span class="k">phone</span> +91 6380500454</a>
         <a href="https://mdshafeeq.club" target="_blank" rel="noopener"><span class="k">site</span> mdshafeeq.club</a>
+        <a href="https://github.com/mohamedshafeeqpay-sketch" target="_blank" rel="noopener"><span class="k">github</span> github.com/mohamedshafeeqpay-sketch</a>
         <a href="https://mdshafeeqcv.netlify.app" target="_blank" rel="noopener"><span class="k">resume</span> mdshafeeqcv.netlify.app</a>
       </div>
       <a class="cta-btn" href="mailto:mdshafeeq2418@gmail.com">Say hello →</a>
